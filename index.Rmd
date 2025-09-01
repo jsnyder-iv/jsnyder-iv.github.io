@@ -1,0 +1,57 @@
+---
+title: "Jaylin Snyder (they/them)"
+links:
+  - label: LinkedIn
+    url: "www.linkedin.com/in/jaylin-snyder-00954119a"
+  - label: Email
+    url: "mailto:csnyde35@jh.edu"
+output:
+  postcards::trestles
+---
+ 
+## About
+
+Jaylin Snyder is a Master of Health Sciences student in the Department of Health, Behavior and Society at the Johns Hopkins University Bloomberg School of Public Health. Their research revolves around LGBTQ+ health disparities, utilizing a health psychology perspective to identify and address the psychological, social, and systemic factors that impact LGBTQ+ health.
+
+## Education
+
+**Johns Hopkins University, Bloomberg School of Public Health** | Baltimore, MD
+
+M.H.S. in Health, Behavior and Society | August 2024 - May 2026
+
+**Virginia Commonwealth University** | Richmond, VA
+
+B.S. in Psychology | August 2019 - May 2023
+
+## Research Experience
+
+**Akré Lab, Bloomberg School of Public Health** | Graduate Research Assistant | October 2024 - Present
+
+**PROGRESS Lab, Virginia Commonwealth University** | Undergraduate Research Assistant, PREP Scholar | January 2021 - May 2024
+
+## Publications
+
+Snyder, J., Mason, K. L., & Hood, K. B. (2025). Trust in providers and social media stories on expectations of discrimination among sexual and gender minority young adults. Culture, Health & Sexuality. Advance online publication. https://doi.org/10.1080/13691058.2025.2495752 
+
+## Posters and Presentations
+
+Snyder, J., Sahasrabudhe, S., & Akré, E.-R. (2025, September 10). The impact of COVID-19 on healthcare access for gender diverse adults: A qualitative study [Poster presentation]. Interdisciplinary Association for Population Health Science Conference, 2025, Pittsburgh, PA, United States.
+
+Snyder, J., & Hood, K. B. (2024, June 28). Intra-community differences in healthcare engagement and stress processes among LGBTQ+ young adults [Paper presentation]. VCU PREP Research Day, Richmond, VA, United States.
+
+Snyder, J., Wynn, A., & Hood, K. B. (2024, May 22-23). Identity disclosure among LGBTQ+ young adults [Poster presentation]. Mid-Atlantic PREP & IMSD Research Symposium, 11th Annual, Chapel Hill, NC, United States.
+
+Snyder, J. (2024, May 3). Three-minute thesis. 3-Minute Thesis Competition, Richmond, VA, United States.
+
+Snyder, J., Mitchell, A., Wynn, A., & Hood, K. B. (2024, March 13-16). Self-reported factors influencing concealment of identity in LGBTQ+ young adults. In K. B. Hood (Chair), Invisibility in Wake of Violence and Healthcare [Symposium]. Southeastern Psychological Association 70th Annual Meeting, Orlando, FL, United States.
+
+Snyder, J., Wynn, A., & Hood, K. B. (2023, November 4). Stories of positive LGBTQ+ experiences in healthcare on expectation of discrimination in transgender and non-binary young adults [Poster presentation]. Society of Southeastern Social Psychologists, 46th Annual Conference, Charlotte, NC, United States.
+
+Snyder, J., Wynn, A., & Hood, K. B. (2023, April 5-8). Age, experiences of discrimination, and expectations in LGBTQ+ healthcare [Poster presentation]. Southeastern Psychological Association, 69th Annual Meeting, New Orleans, LA, United States.
+
+Snyder, J., Muhammad, M., Jones, R., & Pathak, A. (2023, March 28-29). Designing SO/GI intake questions for University Student Health Services [Paper presentation]. Q Symposium, Richmond, VA, United States.
+
+Snyder, J., Bell, A., & Hood, K. B. (2022, March 23-26). Age isn’t everything: Social dominance and transphobic beliefs [Poster presentation]. Southeastern Psychological Association, 68th Annual Meeting, Hilton Head Island, SC, United States.
+
+Snyder, C., & Boyes, M. (2021). (2021, April 12-14) Effect of medications on risk factors for suicide attempts in bipolar I disorder [Paper presentation]. National Conference for Undergraduate Research @Home 2021, Online, United States. https://apps.cur.org/ncur2021/archive/Display_NCUR.aspx?id=21156 
+
